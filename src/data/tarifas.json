@@ -1,0 +1,36 @@
+{
+  "_nota": "Tarifas de referencia de mercado. EDITABLES: ajústelas a sus costos reales antes de cotizar.",
+  "tipoCambioDefault": 20.2,
+  "margenDefault": 0.18,
+  "cruceOversizeUSD": 480,
+  "mx": {
+    "permisoMin": 9500,
+    "permisoMax": 14500,
+    "pilotoKm": 16,
+    "pilotoMin": 7000,
+    "tarifaKm": {
+      "hotshot": 38,
+      "flatbed": 40,
+      "conestoga": 44,
+      "stepdeck": 46,
+      "doubledrop": 50,
+      "lowboy": 52,
+      "rgn": 55
+    }
+  },
+  "us": {
+    "permisoEstadoMin": 95,
+    "permisoEstadoMax": 320,
+    "pilotoMi": 1.95,
+    "pilotoMin": 480,
+    "tarifaMi": {
+      "hotshot": 2.6,
+      "flatbed": 2.8,
+      "conestoga": 3.1,
+      "stepdeck": 3.3,
+      "doubledrop": 3.9,
+      "lowboy": 4.3,
+      "rgn": 4.8
+    }
+  }
+}
